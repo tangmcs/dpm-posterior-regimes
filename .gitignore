@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated figures (reproducible from data/)
+figures/*.pdf
+figures/*.png
+
+# Intermediate checkpoint files (only final ones are needed)
+data/checkpoints/*_checkpoint_[0-9]*.pkl
+data/checkpoints/*_data.pkl
